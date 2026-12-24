@@ -1,15 +1,13 @@
 # Hi, I'm Albert
 
-M.Sc. Computer Science student at KIT Karlsruhe, working on efficient AI systems from model to metal.
-
-I build and benchmark machine learning systems for hardware with tight limits, where latency, throughput and energy use decide whether something works.
+M.Sc. Computer Science student at KIT Karlsruhe. I work on running machine learning models on small hardware and
+measure what that costs in latency, throughput and memory.
 
 ---
 
-### What I'm working on
-- **Edge AI and model optimization:** deep learning inference on embedded and mobile devices
-- **Performance benchmarking:** measuring latency, throughput and energy across ML pipelines
-- **Systems-level ML:** taking research code from Python to C++ in production
+### Projects
+- [embedded-ml-person-detection](https://github.com/Aber-58/embedded-ml-person-detection): TinyYOLOv2 live on a Jetson Nano (team project, deployment is my part)
+- [onnx-edge-bench](https://github.com/Aber-58/onnx-edge-bench): C++ tool that checks whether NNAPI really speeds up a model on a phone. On mine it did not.
 
 ### Tech stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -21,7 +19,7 @@ I build and benchmark machine learning systems for hardware with tight limits, w
 Also: ONNX Runtime, NumPy, Pandas
 
 ### Beyond code
-I do triathlon, and I analyze my training data in Python. Training and systems work run on the same loop: measure, change one thing, measure again.
+I do triathlon and analyze my training data in Python.
 
 ### Contact
 [![Email](https://img.shields.io/badge/Email-mail@albertbr.de-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mail@albertbr.de)
