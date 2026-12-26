@@ -19,7 +19,7 @@ measure what that costs in latency, throughput and memory.
 Also: ONNX Runtime, NumPy, Pandas
 
 ### Beyond code
-I do triathlon and analyze my training data in Python.
+I do triathlon.
 
 ### Contact
 [![Email](https://img.shields.io/badge/Email-mail@albertbr.de-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mail@albertbr.de)
